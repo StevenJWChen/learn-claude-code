@@ -225,3 +225,7 @@ test_providers.py
 # Internal analysis artifacts (not learning material)
 analysis/
 analysis_progress.md
+
+# IC router generated output files
+*.gds
+ic_router_result.png
